@@ -12,3 +12,5 @@ _tmp*
 _posts
 slides*
 *.bak.*
+# v2 faculty site (local-only until the switch)
+v2/
